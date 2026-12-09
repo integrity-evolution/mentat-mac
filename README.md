@@ -24,4 +24,6 @@ spctl --assess --type execute --verbose /Applications/Mentat.app
 
 After you sign in with your Mentat account, the app reads the session files Claude Code keeps in `~/.claude/projects`. It extracts the decisions in them with your own Claude Code and sends the decisions, the session's steps and its tool results to your Mentat workspace. Pause capture in the menu, and nothing is sent until you resume.
 
+Administrators deploying Mentat through MDM can read [MDM.md](MDM.md).
+
 This repository holds releases only.
